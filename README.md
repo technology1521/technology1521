@@ -20,6 +20,11 @@ The stream kept going. Why did the words stop?<br>
 <details>
 <summary><b>AI experiments · 评测与流式输出</b></summary>
 
+**[Eight minutes plus one makes 81?](https://technology1521.github.io/notes/eight-minutes/)** · **[八分钟加一分钟，怎么变成了 81？](https://technology1521.github.io/zh/notes/eight-minutes/)**<br>
+Switch between `8` and `"8"` on the pickup display. 看两个引号怎么改变叫号屏的读数。
+
+[Find a missing footnote](https://technology1521.github.io/notes/missing-citation/) · [脚注是发漏了，还是读丢了？](https://technology1521.github.io/zh/notes/missing-citation/)
+
 **[Why did three wrong answers get 3/3?](https://technology1521.github.io/notes/check-the-checks/)** · **[三条回答全错，怎么都通过了？](https://technology1521.github.io/zh/notes/check-the-checks/)**<br>
 `130 days` contains `30 days`. 改改退货天数，看看哪条规则会漏掉错误。
 
