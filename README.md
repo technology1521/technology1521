@@ -28,7 +28,7 @@ I build tools that work offline. Open a demo with sample data or download the so
 [![Commit Vinyl · Turn a year of Git commits into a record sleeve](commit-vinyl.png)](https://technology1521.github.io/commit-vinyl/)
 
 **[Design a record sleeve](https://technology1521.github.io/commit-vinyl/)** · [Source · 源码](https://github.com/technology1521/commit-vinyl)<br>
-把一年的 Git 提交日期做成唱片封面，换个配色，导出 PNG 或 SVG。
+把一年的 Git 提交日期做成唱片封面或 README 横幅，导出 PNG 或 SVG。
 
 [![Subtitle Loom · Synchronize two drifting subtitle tracks](subtitle-loom.png)](https://technology1521.github.io/subtitle-loom/)
 
@@ -39,3 +39,8 @@ I build tools that work offline. Open a demo with sample data or download the so
 
 **[Trace an ESP32 disconnect](https://github.com/technology1521/esp32-first-fault)** · [Sample log · 样例](https://github.com/technology1521/esp32-first-fault/blob/main/CASE.md)<br>
 在示例日志里，第 6 行先出现 Wi-Fi 201，第 7 行才记录 MQTT 断开。
+
+[![Shape Merge · Find the sample behind an optional or nullable field](shape-merge.png)](https://technology1521.github.io/shape-merge/)
+
+**[Infer TypeScript and JSON Schema](https://technology1521.github.io/shape-merge/)** · [Source · 源码](https://github.com/technology1521/shape-merge)<br>
+把几份 JSON 合成类型。点开船员的 role 字段，看谁没填这个字段，谁填了 null。
