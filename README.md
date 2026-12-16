@@ -5,6 +5,8 @@
 [Three examples in 27 seconds](https://technology1521.github.io/watch/) · [27 秒看三个例子](https://technology1521.github.io/zh/watch/)<br>
 Try a sample or open a local file. 点开封面即可试用，文件在本机处理。
 
+[Experiments](https://technology1521.github.io/experiments/) · [动手实测](https://technology1521.github.io/zh/experiments/) · [Atom](https://technology1521.github.io/feed.xml) · [订阅中文实测](https://technology1521.github.io/zh/feed.xml)
+
 **[Four commits, one, then zero](https://technology1521.github.io/notes/git-year-count/)** · [同一组 Git 记录，为什么跨年后从 4 到 1 再到 0？](https://technology1521.github.io/zh/notes/git-year-count/)
 
 - **Developers · 开发者**　[Diff → PNG](https://technology1521.github.io/patch-reel/)<br>
@@ -41,6 +43,8 @@ Try a sample or open a local file. 点开封面即可试用，文件在本机处
 **[Replay the stream](https://technology1521.github.io/stream-tape/)** · [Source · 源码](https://github.com/technology1521/stream-tape) · [Demo](https://technology1521.github.io/notes/sse-timing/) · [中文演示](https://technology1521.github.io/zh/notes/sse-timing/)<br>
 逐条回放 AI 流式回复，点「最长间隔」找到停顿 820 毫秒的地方，再导出不含原文的时序图。
 
+[How four SSE events became five](https://technology1521.github.io/notes/sse-byte-split/) · [4 条 SSE 消息怎么变成了 5 条？](https://technology1521.github.io/zh/notes/sse-byte-split/)
+
 [![Prompt Race · Compare two runs that both scored 6 out of 8](prompt-race.png)](https://technology1521.github.io/prompt-race/)
 
 **[Compare two answers](https://technology1521.github.io/prompt-race/)** · [Source · 源码](https://github.com/technology1521/prompt-race) · [Demo](https://technology1521.github.io/notes/same-score/) · [中文演示](https://technology1521.github.io/zh/notes/same-score/)<br>
@@ -56,6 +60,8 @@ Try a sample or open a local file. 点开封面即可试用，文件在本机处
 **[Compare CSV files](https://technology1521.github.io/rowshift/)** · [Source · 源码](https://github.com/technology1521/rowshift) · [Demo](https://technology1521.github.io/notes/compare-csv-by-key/) · [中文演示](https://technology1521.github.io/zh/notes/compare-csv-by-key/)<br>
 商品从第 2 行移到第 4 行，单价从 64 降到 58。按编号对齐，查看变动的字段。
 
+[Two CSVs, 27 units each, four changes](https://technology1521.github.io/notes/csv-order-lines/) · [两份 CSV 都是 27 件，打包清单哪里变了？](https://technology1521.github.io/zh/notes/csv-order-lines/)
+
 [![Commit Vinyl · Turn a year of Git commits into a record sleeve](commit-vinyl.png)](https://technology1521.github.io/commit-vinyl/)
 
 **[Design a record sleeve](https://technology1521.github.io/commit-vinyl/)** · [Source · 源码](https://github.com/technology1521/commit-vinyl) · [Demo](https://technology1521.github.io/notes/year-in-git/) · [中文演示](https://technology1521.github.io/zh/notes/year-in-git/)<br>
@@ -65,6 +71,8 @@ Try a sample or open a local file. 点开封面即可试用，文件在本机处
 
 **[Sync bilingual subtitles](https://technology1521.github.io/subtitle-loom/)** · [Source · 源码](https://github.com/technology1521/subtitle-loom) · [Demo](https://technology1521.github.io/notes/subtitle-drift/) · [中文演示](https://technology1521.github.io/zh/notes/subtitle-drift/)<br>
 用首尾两句对白校准逐渐错位的字幕。遇到剪辑不同的版本，逐段校时再导出双语 SRT 或 WebVTT。
+
+[Seven pairs, one line 714 ms late](https://technology1521.github.io/notes/subtitle-gap/) · [首尾都对上了，第 4 句怎么还晚了 714 毫秒？](https://technology1521.github.io/zh/notes/subtitle-gap/)
 
 [![ESP32 First Fault · Trace a disconnect to a serial log line](esp32-first-fault.png)](https://github.com/technology1521/esp32-first-fault)
 
