@@ -1,6 +1,6 @@
 # Offline tools · 离线工具
 
-[12 tools](https://technology1521.github.io/) · [中文工具集](https://technology1521.github.io/zh/) · [ZIP · 离线包](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
+[13 tools](https://technology1521.github.io/) · [中文工具集](https://technology1521.github.io/zh/) · [ZIP · 离线包](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
 
 [![Prompt Race · Compare two runs that both scored 6 out of 8](prompt-race.png)](https://technology1521.github.io/prompt-race/)
 
@@ -18,7 +18,13 @@ The stream kept going. Why did the words stop?<br>
 [6 debugging puzzles](https://technology1521.github.io/challenge/) · [六道排错题](https://technology1521.github.io/zh/challenge/)
 
 <details>
-<summary><b>AI experiments · 评测与流式输出</b></summary>
+<summary><b>AI experiments · 用量、评测与流式输出</b></summary>
+
+[![Token Receipt · Count cached and reasoning tokens once](token-receipt.png)](https://technology1521.github.io/token-receipt/)
+
+**[Token Receipt](https://github.com/technology1521/token-receipt)** · [Try it](https://technology1521.github.io/token-receipt/) · [Walkthrough](https://technology1521.github.io/notes/count-tokens-once/) · [中文演示](https://technology1521.github.io/zh/notes/count-tokens-once/)<br>
+This sample has 11,000 tokens. Which two columns make it look like 19,400?<br>
+一份用量记录里，哪两列重复加出了 8,400 个 token？
 
 **[Eight minutes plus one makes 81?](https://technology1521.github.io/notes/eight-minutes/)** · **[八分钟加一分钟，怎么变成了 81？](https://technology1521.github.io/zh/notes/eight-minutes/)**<br>
 Switch between `8` and `"8"` on the pickup display. 看两个引号怎么改变叫号屏的读数。
