@@ -1,5 +1,7 @@
 # Offline tools · 离线工具
 
+**[Browse all tools and short demos](https://technology1521.github.io/)** &nbsp; · &nbsp; **[中文作品集和操作演示](https://technology1521.github.io/zh/)**
+
 I build tools that work offline. Open a demo with sample data or download the source to run it locally.<br>
 我做的工具可以在本地处理文件。点封面看示例，下载源码后也能离线使用。
 
@@ -12,6 +14,16 @@ I build tools that work offline. Open a demo with sample data or download the so
 
 **[Compare two answers](https://technology1521.github.io/prompt-race/)** · [Source · 源码](https://github.com/technology1521/prompt-race)<br>
 两版都答对了 8 题中的 6 题。逐项对比，找出哪一版把 30 天退货期写成了 14 天。
+
+[![Hueprint · Lock a color and make a palette poster](hueprint.png)](https://technology1521.github.io/hueprint/)
+
+**[Print a palette](https://technology1521.github.io/hueprint/)** · [Source · 源码](https://github.com/technology1521/hueprint)<br>
+保留海边的一抹橙色，换一张山湖的照片继续配色，导出海报和 CSS 色板。
+
+[![Rowshift · Compare CSV exports by one or more keys](rowshift.png)](https://technology1521.github.io/rowshift/)
+
+**[Compare CSV files](https://technology1521.github.io/rowshift/)** · [Source · 源码](https://github.com/technology1521/rowshift)<br>
+商品从第 2 行移到第 4 行，单价从 64 降到 58。按编号对齐，查看变动的字段。
 
 [![Commit Vinyl · Turn a year of Git commits into a record sleeve](commit-vinyl.png)](https://technology1521.github.io/commit-vinyl/)
 
