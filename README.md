@@ -16,11 +16,16 @@ Both runs scored 6/8. Which one cut the return window from 30 to 14 days?<br>
 [The events were 820 ms apart. Why did the words stop for 895 ms?](https://technology1521.github.io/notes/share-sse-timing/) · [Replay event 20](https://technology1521.github.io/stream-tape/#sample=orbit&event=20&lang=en)<br>
 [中文示例里，事件相隔 820 毫秒，文字怎么停了 1,013 毫秒？](https://technology1521.github.io/zh/notes/share-sse-timing/) · [回放第 20 个事件](https://technology1521.github.io/stream-tape/#sample=orbit&event=20&lang=zh)
 
+**[Try three AI questions](https://technology1521.github.io/ai-quiz/) · [三个 AI 数字，看看能答对几题](https://technology1521.github.io/zh/ai-quiz/)**<br>
 [Watch 3 demos in 27s](https://technology1521.github.io/watch/) · [27 秒看演示](https://technology1521.github.io/zh/watch/)<br>
 [6 debugging puzzles](https://technology1521.github.io/challenge/) · [六道排错题](https://technology1521.github.io/zh/challenge/)
 
 <details>
 <summary><b>AI experiments · 用量、评测与流式输出</b></summary>
+
+[![Three AI numbers · 三个 AI 数字 · 30 or 130 days, an 820 ms gap and a token receipt](ai-quiz.png)](https://technology1521.github.io/ai-quiz/)
+
+[Check three answers against real tool output](https://technology1521.github.io/ai-quiz/) · [先答题，再打开三个工具复算](https://technology1521.github.io/zh/ai-quiz/)
 
 [![Token Receipt · Count cached and reasoning tokens once](token-receipt.png)](https://technology1521.github.io/token-receipt/)
 
