@@ -1,38 +1,53 @@
 # Offline tools · 离线工具
 
-**[Browse all tools and short demos](https://technology1521.github.io/)** &nbsp; · &nbsp; **[中文作品集和操作演示](https://technology1521.github.io/zh/)**
+**[10 tools & demos](https://technology1521.github.io/)** · **[中文作品集](https://technology1521.github.io/zh/)** · [ZIP · 离线合集](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
 
-I build offline tools. Try a sample below or [download the collection and videos](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip). Extract the ZIP and open `index.html`.<br>
-我做的工具可以在本地处理文件。点封面试用，或[下载离线合集和演示视频](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)，完整解压后打开 `zh.html`。
+Try a sample or open your own file in the browser.<br>
+点开封面即可试用，文件在本机处理。
+
+- **Developers · 开发者**　[Diff → PNG](https://technology1521.github.io/patch-reel/)<br>
+  [Source · 源码](https://github.com/technology1521/patch-reel) · [Demo](https://technology1521.github.io/notes/git-diff-card/) · [中文演示](https://technology1521.github.io/zh/notes/git-diff-card/)
+- **Creators · 创作者**　[Audio → VTT](https://technology1521.github.io/cuefold/)<br>
+  [Source · 源码](https://github.com/technology1521/cuefold) · [Demo](https://technology1521.github.io/notes/podcast-chapters/) · [中文演示](https://technology1521.github.io/zh/notes/podcast-chapters/)
+
+[![Patch Reel · Turn one Git diff hunk into an image](patch-reel.png)](https://technology1521.github.io/patch-reel/)
+
+**[Patch Reel · Turn a diff into a card](https://technology1521.github.io/patch-reel/)** · [Source · 源码](https://github.com/technology1521/patch-reel)<br>
+把时钟上的 `9:5` 改成 `9:05`。选出补零的那段改动，隐藏路径，导出 README 配图。
+
+[![Cuefold · Add and retime podcast chapters](cuefold.png)](https://technology1521.github.io/cuefold/)
+
+**[Cuefold · Mark podcast chapters](https://technology1521.github.io/cuefold/)** · [Source · 源码](https://github.com/technology1521/cuefold)<br>
+在示例曲的 14.250 秒按 `M` 加一章，把起点调到 15 秒。导出 WebVTT，新章从 15 秒到 18 秒，正好 3 秒。
 
 [![Stream Tape · Replay a captured stream and locate the 820 ms pause](stream-tape.png)](https://technology1521.github.io/stream-tape/)
 
-**[Replay the stream](https://technology1521.github.io/stream-tape/)** · [Source · 源码](https://github.com/technology1521/stream-tape)<br>
+**[Replay the stream](https://technology1521.github.io/stream-tape/)** · [Source · 源码](https://github.com/technology1521/stream-tape) · [Demo](https://technology1521.github.io/notes/sse-timing/) · [中文演示](https://technology1521.github.io/zh/notes/sse-timing/)<br>
 逐条回放 AI 流式回复，点「最长间隔」找到停顿 820 毫秒的地方，再导出不含原文的时序图。
 
 [![Prompt Race · Compare two runs that both scored 6 out of 8](prompt-race.png)](https://technology1521.github.io/prompt-race/)
 
-**[Compare two answers](https://technology1521.github.io/prompt-race/)** · [Source · 源码](https://github.com/technology1521/prompt-race)<br>
+**[Compare two answers](https://technology1521.github.io/prompt-race/)** · [Source · 源码](https://github.com/technology1521/prompt-race) · [Demo](https://technology1521.github.io/notes/same-score/) · [中文演示](https://technology1521.github.io/zh/notes/same-score/)<br>
 两版都答对了 8 题中的 6 题。找出谁把 30 天退货期写成了 14 天，或[先盲评四组回答](https://technology1521.github.io/prompt-race/#blind-zh)再揭晓来源。
 
 [![Hueprint · Lock a color and make a palette poster](hueprint.png)](https://technology1521.github.io/hueprint/)
 
-**[Print a palette](https://technology1521.github.io/hueprint/)** · [Source · 源码](https://github.com/technology1521/hueprint)<br>
+**[Print a palette](https://technology1521.github.io/hueprint/)** · [Source · 源码](https://github.com/technology1521/hueprint) · [Demo](https://technology1521.github.io/notes/lock-a-color/) · [中文演示](https://technology1521.github.io/zh/notes/lock-a-color/)<br>
 保留海边的一抹橙色，换一张山湖的照片继续配色，导出海报和 CSS 色板。
 
 [![Rowshift · Compare CSV exports by one or more keys](rowshift.png)](https://technology1521.github.io/rowshift/)
 
-**[Compare CSV files](https://technology1521.github.io/rowshift/)** · [Source · 源码](https://github.com/technology1521/rowshift)<br>
+**[Compare CSV files](https://technology1521.github.io/rowshift/)** · [Source · 源码](https://github.com/technology1521/rowshift) · [Demo](https://technology1521.github.io/notes/compare-csv-by-key/) · [中文演示](https://technology1521.github.io/zh/notes/compare-csv-by-key/)<br>
 商品从第 2 行移到第 4 行，单价从 64 降到 58。按编号对齐，查看变动的字段。
 
 [![Commit Vinyl · Turn a year of Git commits into a record sleeve](commit-vinyl.png)](https://technology1521.github.io/commit-vinyl/)
 
-**[Design a record sleeve](https://technology1521.github.io/commit-vinyl/)** · [Source · 源码](https://github.com/technology1521/commit-vinyl)<br>
+**[Design a record sleeve](https://technology1521.github.io/commit-vinyl/)** · [Source · 源码](https://github.com/technology1521/commit-vinyl) · [Demo](https://technology1521.github.io/notes/year-in-git/) · [中文演示](https://technology1521.github.io/zh/notes/year-in-git/)<br>
 把一年的 Git 提交日期做成唱片封面或 README 横幅，也可以[把两年刻在同一张图里](https://technology1521.github.io/commit-vinyl/?layout=compare#zh)。
 
 [![Subtitle Loom · Synchronize two drifting subtitle tracks](subtitle-loom.png)](https://technology1521.github.io/subtitle-loom/)
 
-**[Sync bilingual subtitles](https://technology1521.github.io/subtitle-loom/)** · [Source · 源码](https://github.com/technology1521/subtitle-loom)<br>
+**[Sync bilingual subtitles](https://technology1521.github.io/subtitle-loom/)** · [Source · 源码](https://github.com/technology1521/subtitle-loom) · [Demo](https://technology1521.github.io/notes/subtitle-drift/) · [中文演示](https://technology1521.github.io/zh/notes/subtitle-drift/)<br>
 用首尾两句对白校准逐渐错位的字幕。遇到剪辑不同的版本，逐段校时再导出双语 SRT 或 WebVTT。
 
 [![ESP32 First Fault · Trace a disconnect to a serial log line](esp32-first-fault.png)](https://github.com/technology1521/esp32-first-fault)
@@ -42,10 +57,13 @@ I build offline tools. Try a sample below or [download the collection and videos
 
 [![Shape Merge · Find the sample behind an optional or nullable field](shape-merge.png)](https://technology1521.github.io/shape-merge/)
 
-**[Infer TypeScript and JSON Schema](https://technology1521.github.io/shape-merge/)** · [Source · 源码](https://github.com/technology1521/shape-merge)<br>
+**[Infer TypeScript and JSON Schema](https://technology1521.github.io/shape-merge/)** · [Source · 源码](https://github.com/technology1521/shape-merge) · [Demo](https://technology1521.github.io/notes/optional-or-null/) · [中文演示](https://technology1521.github.io/zh/notes/optional-or-null/)<br>
 把几份 JSON 合成类型。点开船员的 role 字段，看谁没填这个字段，谁填了 null。
 
 [![Frame Delta · Exclude a moving status light from two screenshots](frame-delta.png)](https://technology1521.github.io/frame-delta/)
 
-**[Compare screenshots](https://technology1521.github.io/frame-delta/)** · [Source · 源码](https://github.com/technology1521/frame-delta)<br>
+**[Compare screenshots](https://technology1521.github.io/frame-delta/)** · [Source · 源码](https://github.com/technology1521/frame-delta) · [Demo](https://technology1521.github.io/notes/ignore-moving-pixels/) · [中文演示](https://technology1521.github.io/zh/notes/ignore-moving-pixels/)<br>
 两张船票有四处变化。框掉右上角的状态灯，就能单独查看剩下三处，导出轮廓图。
+
+[Download the tools and videos](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip), extract the ZIP and open `index.html`.<br>
+[下载工具和演示视频](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)，完整解压后打开 `zh.html`。
