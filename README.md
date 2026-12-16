@@ -2,8 +2,8 @@
 
 **[Browse all tools and short demos](https://technology1521.github.io/)** &nbsp; · &nbsp; **[中文作品集和操作演示](https://technology1521.github.io/zh/)**
 
-I build tools that work offline. Open a demo with sample data or download the source to run it locally.<br>
-我做的工具可以在本地处理文件。点封面看示例，下载源码后也能离线使用。
+I build offline tools. Try a sample below or [download all seven tools and videos](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip). Extract the ZIP and open `index.html`.<br>
+我做的工具可以在本地处理文件。点封面试用，或[下载七款工具和演示视频](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)，完整解压后打开 `zh.html`。
 
 [![Stream Tape · Replay a captured stream and locate the 820 ms pause](stream-tape.png)](https://technology1521.github.io/stream-tape/)
 
@@ -33,7 +33,7 @@ I build tools that work offline. Open a demo with sample data or download the so
 [![Subtitle Loom · Synchronize two drifting subtitle tracks](subtitle-loom.png)](https://technology1521.github.io/subtitle-loom/)
 
 **[Sync bilingual subtitles](https://technology1521.github.io/subtitle-loom/)** · [Source · 源码](https://github.com/technology1521/subtitle-loom)<br>
-用首尾两句对白校准逐渐错位的字幕，再导出双语 SRT 或 WebVTT。
+用首尾两句对白校准逐渐错位的字幕。遇到剪辑不同的版本，逐段校时再导出双语 SRT 或 WebVTT。
 
 [![ESP32 First Fault · Trace a disconnect to a serial log line](esp32-first-fault.png)](https://github.com/technology1521/esp32-first-fault)
 
