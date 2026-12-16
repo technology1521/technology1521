@@ -2,8 +2,8 @@
 
 **[10 tools & demos](https://technology1521.github.io/)** · **[中文作品集](https://technology1521.github.io/zh/)** · [ZIP · 离线合集](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
 
-Try a sample or open your own file in the browser.<br>
-点开封面即可试用，文件在本机处理。
+[Three examples in 27 seconds](https://technology1521.github.io/watch/) · [27 秒看三个例子](https://technology1521.github.io/zh/watch/)<br>
+Try a sample or open a local file. 点开封面即可试用，文件在本机处理。
 
 - **Developers · 开发者**　[Diff → PNG](https://technology1521.github.io/patch-reel/)<br>
   [Source · 源码](https://github.com/technology1521/patch-reel) · [Demo](https://technology1521.github.io/notes/git-diff-card/) · [中文演示](https://technology1521.github.io/zh/notes/git-diff-card/)
