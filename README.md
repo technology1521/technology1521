@@ -1,0 +1,29 @@
+# Offline tools · 离线工具
+
+I build tools that work offline. Open a demo with sample data or download the source to run it locally.<br>
+我做的工具可以在本地处理文件。点封面看示例，下载源码后也能离线使用。
+
+[![Stream Tape · Replay a captured stream and locate the 820 ms pause](stream-tape.png)](https://technology1521.github.io/stream-tape/)
+
+**[Replay the stream](https://technology1521.github.io/stream-tape/)** · [Source · 源码](https://github.com/technology1521/stream-tape)<br>
+逐条回放 AI 流式回复，点「最长间隔」找到停顿 820 毫秒的地方。
+
+[![Prompt Race · Compare two runs that both scored 6 out of 8](prompt-race.png)](https://technology1521.github.io/prompt-race/)
+
+**[Compare two answers](https://technology1521.github.io/prompt-race/)** · [Source · 源码](https://github.com/technology1521/prompt-race)<br>
+两版都答对了 8 题中的 6 题。逐项对比，找出哪一版把 30 天退货期写成了 14 天。
+
+[![Commit Vinyl · Turn a year of Git commits into a record sleeve](commit-vinyl.png)](https://technology1521.github.io/commit-vinyl/)
+
+**[Design a record sleeve](https://technology1521.github.io/commit-vinyl/)** · [Source · 源码](https://github.com/technology1521/commit-vinyl)<br>
+把一年的 Git 提交日期做成唱片封面，换个配色，导出 PNG 或 SVG。
+
+[![Subtitle Loom · Synchronize two drifting subtitle tracks](subtitle-loom.png)](https://technology1521.github.io/subtitle-loom/)
+
+**[Sync bilingual subtitles](https://technology1521.github.io/subtitle-loom/)** · [Source · 源码](https://github.com/technology1521/subtitle-loom)<br>
+用首尾两句对白校准逐渐错位的字幕，再导出双语 SRT 或 WebVTT。
+
+[![ESP32 First Fault · Trace a disconnect to a serial log line](esp32-first-fault.png)](https://github.com/technology1521/esp32-first-fault)
+
+**[Trace an ESP32 disconnect](https://github.com/technology1521/esp32-first-fault)** · [Sample log · 样例](https://github.com/technology1521/esp32-first-fault/blob/main/CASE.md)<br>
+在示例日志里，第 6 行先出现 Wi-Fi 201，第 7 行才记录 MQTT 断开。
