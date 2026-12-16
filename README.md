@@ -1,19 +1,17 @@
 # Offline tools · 离线工具
 
-**[12 tools & demos](https://technology1521.github.io/)** · **[中文作品集](https://technology1521.github.io/zh/)** · [ZIP · 离线合集](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
+[Try 12 tools](https://technology1521.github.io/) · [中文作品集](https://technology1521.github.io/zh/) · [Download ZIP · 离线合集](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
 
-**[Can you spot four changes?](https://technology1521.github.io/notes/ferry-changes/)** · **[船票找不同](https://technology1521.github.io/zh/notes/ferry-changes/)**<br>
-One change affects only 246 pixels. 漏看这一处，可能白等半小时。
+**[Why did three wrong answers get 3/3?](https://technology1521.github.io/notes/check-the-checks/)** · **[三条回答全错，怎么都通过了？](https://technology1521.github.io/zh/notes/check-the-checks/)**<br>
+`130 days` contains `30 days`. 改改退货天数，看看哪条规则会漏掉错误。
 
-[Three examples in 27 seconds](https://technology1521.github.io/watch/) · [27 秒看三个例子](https://technology1521.github.io/zh/watch/)<br>
-Try a sample or open a local file. 点开封面即可试用，文件在本机处理。
+**[Spot four changes](https://technology1521.github.io/notes/ferry-changes/)** · **[船票找不同](https://technology1521.github.io/zh/notes/ferry-changes/)**<br>
+One change affects just 246 pixels. 漏看这一处，可能跑错码头。
 
-**[Six debugging puzzles](https://technology1521.github.io/challenge/) · [挑战六道排错题](https://technology1521.github.io/zh/challenge/)**<br>
-Try a puzzle, open the original files or run a 12-minute workshop. 先做题，再动手验证。页面里有投屏讲稿和可打印题卡。
+[Three demos in 27 seconds](https://technology1521.github.io/watch/) · [27 秒看三个例子](https://technology1521.github.io/zh/watch/)<br>
+[Six debugging puzzles](https://technology1521.github.io/challenge/) · [挑战六道排错题](https://technology1521.github.io/zh/challenge/) · [Experiments](https://technology1521.github.io/experiments/) · [动手实测](https://technology1521.github.io/zh/experiments/) · [Feed](https://technology1521.github.io/feed.xml) · [中文订阅](https://technology1521.github.io/zh/feed.xml)
 
-[Experiments](https://technology1521.github.io/experiments/) · [动手实测](https://technology1521.github.io/zh/experiments/) · [Atom](https://technology1521.github.io/feed.xml) · [订阅中文实测](https://technology1521.github.io/zh/feed.xml)
-
-**[Four commits, one, then zero](https://technology1521.github.io/notes/git-year-count/)** · [同一组 Git 记录，为什么跨年后从 4 到 1 再到 0？](https://technology1521.github.io/zh/notes/git-year-count/)
+[Four commits, one, then zero](https://technology1521.github.io/notes/git-year-count/) · [同一组 Git 记录，为什么跨年后从 4 到 1 再到 0？](https://technology1521.github.io/zh/notes/git-year-count/)
 
 - **Developers · 开发者**　[Diff → PNG](https://technology1521.github.io/patch-reel/)<br>
   [Source · 源码](https://github.com/technology1521/patch-reel) · [Demo](https://technology1521.github.io/notes/git-diff-card/) · [中文演示](https://technology1521.github.io/zh/notes/git-diff-card/)
