@@ -5,6 +5,8 @@
 [Three examples in 27 seconds](https://technology1521.github.io/watch/) · [27 秒看三个例子](https://technology1521.github.io/zh/watch/)<br>
 Try a sample or open a local file. 点开封面即可试用，文件在本机处理。
 
+**[Four commits, one, then zero](https://technology1521.github.io/notes/git-year-count/)** · [同一组 Git 记录，为什么跨年后从 4 到 1 再到 0？](https://technology1521.github.io/zh/notes/git-year-count/)
+
 - **Developers · 开发者**　[Diff → PNG](https://technology1521.github.io/patch-reel/)<br>
   [Source · 源码](https://github.com/technology1521/patch-reel) · [Demo](https://technology1521.github.io/notes/git-diff-card/) · [中文演示](https://technology1521.github.io/zh/notes/git-diff-card/)
 - **Creators · 创作者**　[Audio → VTT](https://technology1521.github.io/cuefold/)<br>
@@ -13,12 +15,14 @@ Try a sample or open a local file. 点开封面即可试用，文件在本机处
 [![Inkveil · Mark up a screenshot and verify the redactions](inkveil.png)](https://technology1521.github.io/inkveil/)
 
 **[Inkveil · Redact a screenshot](https://technology1521.github.io/inkveil/)** · [Source · 源码](https://github.com/technology1521/inkveil) · [Demo](https://technology1521.github.io/notes/redact-a-screenshot/) · [中文演示](https://technology1521.github.io/zh/notes/redact-a-screenshot/)<br>
-标出 413 报错，遮住邮箱和预览链接。下载前重新打开 PNG，逐个核验遮挡区里的像素。
+标出 413 报错，遮住邮箱和预览链接。放大到 4 倍，沿黑框四条边检查漏字。
+
+[Both PNGs passed. One still shows a digit.](https://technology1521.github.io/notes/mask-check/) · [拖动黑框，看看第几列开始漏字](https://technology1521.github.io/zh/notes/mask-check/)
 
 [![Repo Loom · Explore file sizes in a treemap](repo-loom.png)](https://technology1521.github.io/repo-loom/)
 
-**[Find large folders](https://technology1521.github.io/repo-loom/)** · [Source · 源码](https://github.com/technology1521/repo-loom) · [Demo](https://technology1521.github.io/notes/repo-size-map/) · [中文演示](https://technology1521.github.io/zh/notes/repo-size-map/)<br>
-哪个目录最占空间？打开示例中的 atlas 看一眼。16 个珊瑚礁文件占这个目录的 76.3%，占整个项目的 28.1%。
+**[Explore a ZIP or folder](https://technology1521.github.io/repo-loom/)** · [Source · 源码](https://github.com/technology1521/repo-loom) · [Demo](https://technology1521.github.io/notes/repo-size-map/) · [中文演示](https://technology1521.github.io/zh/notes/repo-size-map/)<br>
+拖入 ZIP，对比压缩前后的文件大小。也可以从 atlas 文件夹的示例入手，看看为什么同一批文件既占 76.3%，又占 28.1%。
 
 [Why is the ZIP 5.4× the HTML size?](https://technology1521.github.io/notes/source-zip-vs-html/) · [实测三个项目的 78 个文件](https://technology1521.github.io/zh/notes/source-zip-vs-html/)
 
