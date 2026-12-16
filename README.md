@@ -1,8 +1,8 @@
 # Offline tools · 离线工具
 
-[14 tools](https://technology1521.github.io/) · [中文工具集](https://technology1521.github.io/zh/) · [ZIP · 离线包](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
+[15 tools](https://technology1521.github.io/) · [中文工具集](https://technology1521.github.io/zh/) · [ZIP · 离线包](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
 
-[Time](https://technology1521.github.io/#tools=time) · [时间工具](https://technology1521.github.io/zh/#tools=time) · [Screenshots](https://technology1521.github.io/#tools=screenshots) · [截图对比与遮挡](https://technology1521.github.io/zh/#tools=screenshots) · [CSV & JSON](https://technology1521.github.io/#tools=data) · [表格与数据](https://technology1521.github.io/zh/#tools=data) · [AI tools](https://technology1521.github.io/#tools=ai) · [AI 用量与评测](https://technology1521.github.io/zh/#tools=ai)
+[Creative](https://technology1521.github.io/#tools=visual) · [创作工具](https://technology1521.github.io/zh/#tools=visual) · [Time](https://technology1521.github.io/#tools=time) · [时间工具](https://technology1521.github.io/zh/#tools=time) · [Screenshots](https://technology1521.github.io/#tools=screenshots) · [截图对比与遮挡](https://technology1521.github.io/zh/#tools=screenshots) · [CSV & JSON](https://technology1521.github.io/#tools=data) · [表格与数据](https://technology1521.github.io/zh/#tools=data) · [AI tools](https://technology1521.github.io/#tools=ai) · [AI 用量与评测](https://technology1521.github.io/zh/#tools=ai)
 
 [![Prompt Race · Compare two runs that both scored 6 out of 8](prompt-race.png)](https://technology1521.github.io/prompt-race/)
 
@@ -111,7 +111,13 @@ One change affects just 246 pixels. 漏看这一处，可能跑错码头。
 </details>
 
 <details>
-<summary><b>Time, media &amp; color · 周会、字幕、播客与配色</b></summary>
+<summary><b>Crafts, time &amp; media · 拼豆、周会、字幕、播客与配色</b></summary>
+
+[![Bead Ledger · A winking tabby on a square pegboard](bead-ledger.png)](https://technology1521.github.io/bead-ledger/)
+
+**[Bead Ledger](https://github.com/technology1521/bead-ledger)** · [Make a pattern](https://technology1521.github.io/bead-ledger/) · [Check the colors](https://technology1521.github.io/notes/five-orange-short/) · [中文演示](https://technology1521.github.io/zh/notes/five-orange-short/)<br>
+Why do 625 beads fall short of a 610-bead cat? Try the stock check, then print a letter chart.<br>
+图纸需要 154 颗橘色，手里只有 149 颗。下载样图存档，试试怎样补齐这 5 颗。
 
 [![Meeting Drift · London at 14:00, 13:00 and 14:00 again](meeting-drift.png)](https://technology1521.github.io/meeting-drift/)
 
