@@ -1,6 +1,6 @@
 # Offline tools · 离线工具
 
-**[10 tools & demos](https://technology1521.github.io/)** · **[中文作品集](https://technology1521.github.io/zh/)** · [ZIP · 离线合集](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
+**[11 tools & demos](https://technology1521.github.io/)** · **[中文作品集](https://technology1521.github.io/zh/)** · [ZIP · 离线合集](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
 
 [Three examples in 27 seconds](https://technology1521.github.io/watch/) · [27 秒看三个例子](https://technology1521.github.io/zh/watch/)<br>
 Try a sample or open a local file. 点开封面即可试用，文件在本机处理。
@@ -9,6 +9,11 @@ Try a sample or open a local file. 点开封面即可试用，文件在本机处
   [Source · 源码](https://github.com/technology1521/patch-reel) · [Demo](https://technology1521.github.io/notes/git-diff-card/) · [中文演示](https://technology1521.github.io/zh/notes/git-diff-card/)
 - **Creators · 创作者**　[Audio → VTT](https://technology1521.github.io/cuefold/)<br>
   [Source · 源码](https://github.com/technology1521/cuefold) · [Demo](https://technology1521.github.io/notes/podcast-chapters/) · [中文演示](https://technology1521.github.io/zh/notes/podcast-chapters/)
+
+[![Repo Loom · Explore file sizes in a treemap](repo-loom.png)](https://technology1521.github.io/repo-loom/)
+
+**[Find large folders](https://technology1521.github.io/repo-loom/)** · [Source · 源码](https://github.com/technology1521/repo-loom) · [Demo](https://technology1521.github.io/notes/repo-size-map/) · [中文演示](https://technology1521.github.io/zh/notes/repo-size-map/)<br>
+哪个目录最占空间？打开示例中的 atlas 看一眼。16 个珊瑚礁文件占这个目录的 76.3%，占整个项目的 28.1%。
 
 [![Patch Reel · Turn one Git diff hunk into an image](patch-reel.png)](https://technology1521.github.io/patch-reel/)
 
