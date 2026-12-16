@@ -1,22 +1,44 @@
 # Offline tools · 离线工具
 
-[Try 12 tools](https://technology1521.github.io/) · [中文作品集](https://technology1521.github.io/zh/) · [Download ZIP · 离线合集](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
+[12 tools](https://technology1521.github.io/) · [中文工具集](https://technology1521.github.io/zh/) · [ZIP · 离线包](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
+
+[![Prompt Race · Compare two runs that both scored 6 out of 8](prompt-race.png)](https://technology1521.github.io/prompt-race/)
+
+**[Prompt Race](https://github.com/technology1521/prompt-race)** · [Try it](https://technology1521.github.io/prompt-race/) · [Walkthrough](https://technology1521.github.io/notes/same-score/) · [中文演示](https://technology1521.github.io/zh/notes/same-score/)<br>
+Both runs scored 6/8. Which one cut the return window from 30 to 14 days?<br>
+两组回答同分，哪一组缩短了退货期？也可以[先盲评四组回答](https://technology1521.github.io/prompt-race/#blind-zh)。
+
+[![Stream Tape · Compare a gap between events with a pause in visible text](stream-tape.png)](https://technology1521.github.io/stream-tape/)
+
+**[Stream Tape](https://github.com/technology1521/stream-tape)** · [Replay](https://technology1521.github.io/stream-tape/) · [Walkthrough](https://technology1521.github.io/notes/sse-timing/) · [中文演示](https://technology1521.github.io/zh/notes/sse-timing/)<br>
+The stream kept going. Why did the words stop?<br>
+中文示例最长事件间隔 820 毫秒，文字却停了 1,013 毫秒。
+
+[Watch 3 demos in 27s](https://technology1521.github.io/watch/) · [27 秒看演示](https://technology1521.github.io/zh/watch/)<br>
+[6 debugging puzzles](https://technology1521.github.io/challenge/) · [六道排错题](https://technology1521.github.io/zh/challenge/)
+
+<details>
+<summary><b>AI experiments · 评测与流式输出</b></summary>
 
 **[Why did three wrong answers get 3/3?](https://technology1521.github.io/notes/check-the-checks/)** · **[三条回答全错，怎么都通过了？](https://technology1521.github.io/zh/notes/check-the-checks/)**<br>
 `130 days` contains `30 days`. 改改退货天数，看看哪条规则会漏掉错误。
 
+[Try two offline streams · ZIP](https://technology1521.github.io/data/stream-tape-pauses/stream-tape-pauses-60140296ec.zip) · 每隔 250 毫秒都有事件，文字为什么还会停一秒？
+
+[How four SSE events became five](https://technology1521.github.io/notes/sse-byte-split/) · [4 条 SSE 消息怎么变成了 5 条？](https://technology1521.github.io/zh/notes/sse-byte-split/)
+
+</details>
+
+<details>
+<summary><b>Files &amp; screenshots · 截图、CSV、JSON 与 ZIP</b></summary>
+
 **[Spot four changes](https://technology1521.github.io/notes/ferry-changes/)** · **[船票找不同](https://technology1521.github.io/zh/notes/ferry-changes/)**<br>
 One change affects just 246 pixels. 漏看这一处，可能跑错码头。
 
-[Three demos in 27 seconds](https://technology1521.github.io/watch/) · [27 秒看三个例子](https://technology1521.github.io/zh/watch/)<br>
-[Six debugging puzzles](https://technology1521.github.io/challenge/) · [挑战六道排错题](https://technology1521.github.io/zh/challenge/) · [Experiments](https://technology1521.github.io/experiments/) · [动手实测](https://technology1521.github.io/zh/experiments/) · [Feed](https://technology1521.github.io/feed.xml) · [中文订阅](https://technology1521.github.io/zh/feed.xml)
+[![Frame Delta · Exclude a moving status light from two screenshots](frame-delta.png)](https://technology1521.github.io/frame-delta/)
 
-[Four commits, one, then zero](https://technology1521.github.io/notes/git-year-count/) · [同一组 Git 记录，为什么跨年后从 4 到 1 再到 0？](https://technology1521.github.io/zh/notes/git-year-count/)
-
-- **Developers · 开发者**　[Diff → PNG](https://technology1521.github.io/patch-reel/)<br>
-  [Source · 源码](https://github.com/technology1521/patch-reel) · [Demo](https://technology1521.github.io/notes/git-diff-card/) · [中文演示](https://technology1521.github.io/zh/notes/git-diff-card/)
-- **Creators · 创作者**　[Audio → VTT](https://technology1521.github.io/cuefold/)<br>
-  [Source · 源码](https://github.com/technology1521/cuefold) · [Demo](https://technology1521.github.io/notes/podcast-chapters/) · [中文演示](https://technology1521.github.io/zh/notes/podcast-chapters/)
+**[Compare screenshots](https://technology1521.github.io/frame-delta/)** · [Source · 源码](https://github.com/technology1521/frame-delta) · [Demo](https://technology1521.github.io/notes/ignore-moving-pixels/) · [中文演示](https://technology1521.github.io/zh/notes/ignore-moving-pixels/)<br>
+选择变化区域，检查前后两帧。可以导出局部对比 GIF，也可以只保存双色轮廓图。
 
 [![Inkveil · Mark up a screenshot and verify the redactions](inkveil.png)](https://technology1521.github.io/inkveil/)
 
@@ -25,42 +47,6 @@ One change affects just 246 pixels. 漏看这一处，可能跑错码头。
 
 [Both PNGs passed. One still shows a digit.](https://technology1521.github.io/notes/mask-check/) · [拖动黑框，看看第几列开始漏字](https://technology1521.github.io/zh/notes/mask-check/)
 
-[![Repo Loom · Explore file sizes in a treemap](repo-loom.png)](https://technology1521.github.io/repo-loom/)
-
-**[Explore a ZIP or folder](https://technology1521.github.io/repo-loom/)** · [Source · 源码](https://github.com/technology1521/repo-loom) · [Demo](https://technology1521.github.io/notes/repo-size-map/) · [中文演示](https://technology1521.github.io/zh/notes/repo-size-map/)<br>
-拖入 ZIP，对比压缩前后的文件大小。也可以从 atlas 文件夹的示例入手，看看为什么同一批文件既占 76.3%，又占 28.1%。
-
-[Why is the ZIP 5.4× the HTML size?](https://technology1521.github.io/notes/source-zip-vs-html/) · [实测三个项目的 78 个文件](https://technology1521.github.io/zh/notes/source-zip-vs-html/)
-
-[![Patch Reel · Turn one Git diff hunk into an image](patch-reel.png)](https://technology1521.github.io/patch-reel/)
-
-**[Patch Reel · Turn a diff into a card](https://technology1521.github.io/patch-reel/)** · [Source · 源码](https://github.com/technology1521/patch-reel)<br>
-把时钟上的 `9:5` 改成 `9:05`。选出补零的那段改动，隐藏路径，导出 README 配图。
-
-[![Cuefold · Add and retime podcast chapters](cuefold.png)](https://technology1521.github.io/cuefold/)
-
-**[Cuefold · Mark podcast chapters](https://technology1521.github.io/cuefold/)** · [Source · 源码](https://github.com/technology1521/cuefold)<br>
-在示例曲的 14.250 秒按 `M` 加一章，把起点调到 15 秒。导出 WebVTT，新章从 15 秒到 18 秒，正好 3 秒。
-
-[![Stream Tape · Compare a gap between events with a pause in visible text](stream-tape.png)](https://technology1521.github.io/stream-tape/)
-
-**[Replay the stream](https://technology1521.github.io/stream-tape/)** · [Source · 源码](https://github.com/technology1521/stream-tape) · [Demo](https://technology1521.github.io/notes/sse-timing/) · [中文演示](https://technology1521.github.io/zh/notes/sse-timing/)<br>
-中文示例中，最长事件间隔是 820 毫秒，文字却停了 1,013 毫秒。试着找出只有空白的那条事件。
-
-[Try two offline streams · ZIP](https://technology1521.github.io/data/stream-tape-pauses/stream-tape-pauses-60140296ec.zip) · 每隔 250 毫秒都有事件，文字为什么还会停一秒？
-
-[How four SSE events became five](https://technology1521.github.io/notes/sse-byte-split/) · [4 条 SSE 消息怎么变成了 5 条？](https://technology1521.github.io/zh/notes/sse-byte-split/)
-
-[![Prompt Race · Compare two runs that both scored 6 out of 8](prompt-race.png)](https://technology1521.github.io/prompt-race/)
-
-**[Compare two answers](https://technology1521.github.io/prompt-race/)** · [Source · 源码](https://github.com/technology1521/prompt-race) · [Demo](https://technology1521.github.io/notes/same-score/) · [中文演示](https://technology1521.github.io/zh/notes/same-score/)<br>
-两版都答对了 8 题中的 6 题。找出谁把 30 天退货期写成了 14 天，或[先盲评四组回答](https://technology1521.github.io/prompt-race/#blind-zh)再揭晓来源。
-
-[![Hueprint · Lock a color and make a palette poster](hueprint.png)](https://technology1521.github.io/hueprint/)
-
-**[Print a palette](https://technology1521.github.io/hueprint/)** · [Source · 源码](https://github.com/technology1521/hueprint) · [Demo](https://technology1521.github.io/notes/lock-a-color/) · [中文演示](https://technology1521.github.io/zh/notes/lock-a-color/)<br>
-保留海边的一抹橙色，换一张山湖的照片继续配色，导出海报和 CSS 色板。
-
 [![Rowshift · Compare CSV exports by one or more keys](rowshift.png)](https://technology1521.github.io/rowshift/)
 
 **[Compare CSV files](https://technology1521.github.io/rowshift/)** · [Source · 源码](https://github.com/technology1521/rowshift) · [Demo](https://technology1521.github.io/notes/compare-csv-by-key/) · [中文演示](https://technology1521.github.io/zh/notes/compare-csv-by-key/)<br>
@@ -68,10 +54,44 @@ One change affects just 246 pixels. 漏看这一处，可能跑错码头。
 
 [Two CSVs, 27 units each, four changes](https://technology1521.github.io/notes/csv-order-lines/) · [两份 CSV 都是 27 件，打包清单哪里变了？](https://technology1521.github.io/zh/notes/csv-order-lines/)
 
+[![Shape Merge · Find the sample behind an optional or nullable field](shape-merge.png)](https://technology1521.github.io/shape-merge/)
+
+**[Infer TypeScript and JSON Schema](https://technology1521.github.io/shape-merge/)** · [Source · 源码](https://github.com/technology1521/shape-merge) · [Demo](https://technology1521.github.io/notes/optional-or-null/) · [中文演示](https://technology1521.github.io/zh/notes/optional-or-null/)<br>
+把几份 JSON 合成类型。点开船员的 role 字段，看谁没填这个字段，谁填了 null。
+
+[![Repo Loom · Explore file sizes in a treemap](repo-loom.png)](https://technology1521.github.io/repo-loom/)
+
+**[Explore a ZIP or folder](https://technology1521.github.io/repo-loom/)** · [Source · 源码](https://github.com/technology1521/repo-loom) · [Demo](https://technology1521.github.io/notes/repo-size-map/) · [中文演示](https://technology1521.github.io/zh/notes/repo-size-map/)<br>
+拖入 ZIP，对比压缩前后的文件大小。也可以从 atlas 文件夹的示例入手，看看为什么同一批文件既占 76.3%，又占 28.1%。
+
+[Why is the ZIP 5.4× the HTML size?](https://technology1521.github.io/notes/source-zip-vs-html/) · [实测三个项目的 78 个文件](https://technology1521.github.io/zh/notes/source-zip-vs-html/)
+
+</details>
+
+<details>
+<summary><b>Git &amp; hardware · Git 记录、代码差异与 ESP32</b></summary>
+
 [![Commit Vinyl · Turn a year of Git commits into a record sleeve](commit-vinyl.png)](https://technology1521.github.io/commit-vinyl/)
 
 **[Design a record sleeve](https://technology1521.github.io/commit-vinyl/)** · [Source · 源码](https://github.com/technology1521/commit-vinyl) · [Demo](https://technology1521.github.io/notes/year-in-git/) · [中文演示](https://technology1521.github.io/zh/notes/year-in-git/)<br>
 把一年的 Git 提交日期做成唱片封面或 README 横幅，也可以[把两年刻在同一张图里](https://technology1521.github.io/commit-vinyl/?layout=compare#zh)。
+
+[Four commits, one, then zero](https://technology1521.github.io/notes/git-year-count/) · [同一组 Git 记录，为什么跨年后从 4 到 1 再到 0？](https://technology1521.github.io/zh/notes/git-year-count/)
+
+[![Patch Reel · Turn one Git diff hunk into an image](patch-reel.png)](https://technology1521.github.io/patch-reel/)
+
+**[Patch Reel · Turn a diff into a card](https://technology1521.github.io/patch-reel/)** · [Source · 源码](https://github.com/technology1521/patch-reel) · [Demo](https://technology1521.github.io/notes/git-diff-card/) · [中文演示](https://technology1521.github.io/zh/notes/git-diff-card/)<br>
+把时钟上的 `9:5` 改成 `9:05`。选出补零的那段改动，隐藏路径，导出 README 配图。
+
+[![ESP32 First Fault · Trace a disconnect to a serial log line](esp32-first-fault.png)](https://github.com/technology1521/esp32-first-fault)
+
+**[Trace an ESP32 disconnect](https://github.com/technology1521/esp32-first-fault)** · [Sample log · 样例](https://github.com/technology1521/esp32-first-fault/blob/main/CASE.md)<br>
+在示例日志里，第 6 行先出现 Wi-Fi 201，第 7 行才记录 MQTT 断开。
+
+</details>
+
+<details>
+<summary><b>Media &amp; color · 字幕、播客与配色</b></summary>
 
 [![Subtitle Loom · Synchronize two drifting subtitle tracks](subtitle-loom.png)](https://technology1521.github.io/subtitle-loom/)
 
@@ -80,20 +100,19 @@ One change affects just 246 pixels. 漏看这一处，可能跑错码头。
 
 [Seven pairs, one line 714 ms late](https://technology1521.github.io/notes/subtitle-gap/) · [首尾都对上了，第 4 句怎么还晚了 714 毫秒？](https://technology1521.github.io/zh/notes/subtitle-gap/)
 
-[![ESP32 First Fault · Trace a disconnect to a serial log line](esp32-first-fault.png)](https://github.com/technology1521/esp32-first-fault)
+[![Cuefold · Add and retime podcast chapters](cuefold.png)](https://technology1521.github.io/cuefold/)
 
-**[Trace an ESP32 disconnect](https://github.com/technology1521/esp32-first-fault)** · [Sample log · 样例](https://github.com/technology1521/esp32-first-fault/blob/main/CASE.md)<br>
-在示例日志里，第 6 行先出现 Wi-Fi 201，第 7 行才记录 MQTT 断开。
+**[Cuefold · Mark podcast chapters](https://technology1521.github.io/cuefold/)** · [Source · 源码](https://github.com/technology1521/cuefold) · [Demo](https://technology1521.github.io/notes/podcast-chapters/) · [中文演示](https://technology1521.github.io/zh/notes/podcast-chapters/)<br>
+在示例曲的 14.250 秒按 `M` 加一章，把起点调到 15 秒。导出 WebVTT，新章从 15 秒到 18 秒，正好 3 秒。
 
-[![Shape Merge · Find the sample behind an optional or nullable field](shape-merge.png)](https://technology1521.github.io/shape-merge/)
+[![Hueprint · Lock a color and make a palette poster](hueprint.png)](https://technology1521.github.io/hueprint/)
 
-**[Infer TypeScript and JSON Schema](https://technology1521.github.io/shape-merge/)** · [Source · 源码](https://github.com/technology1521/shape-merge) · [Demo](https://technology1521.github.io/notes/optional-or-null/) · [中文演示](https://technology1521.github.io/zh/notes/optional-or-null/)<br>
-把几份 JSON 合成类型。点开船员的 role 字段，看谁没填这个字段，谁填了 null。
+**[Print a palette](https://technology1521.github.io/hueprint/)** · [Source · 源码](https://github.com/technology1521/hueprint) · [Demo](https://technology1521.github.io/notes/lock-a-color/) · [中文演示](https://technology1521.github.io/zh/notes/lock-a-color/)<br>
+保留海边的一抹橙色，换一张山湖的照片继续配色，导出海报和 CSS 色板。
 
-[![Frame Delta · Exclude a moving status light from two screenshots](frame-delta.png)](https://technology1521.github.io/frame-delta/)
+</details>
 
-**[Compare screenshots](https://technology1521.github.io/frame-delta/)** · [Source · 源码](https://github.com/technology1521/frame-delta) · [Demo](https://technology1521.github.io/notes/ignore-moving-pixels/) · [中文演示](https://technology1521.github.io/zh/notes/ignore-moving-pixels/)<br>
-选择变化区域，检查前后两帧。可以导出局部对比 GIF，也可以只保存双色轮廓图。
+[Experiments](https://technology1521.github.io/experiments/) · [动手实测](https://technology1521.github.io/zh/experiments/) · [Atom](https://technology1521.github.io/feed.xml) · [中文订阅](https://technology1521.github.io/zh/feed.xml)
 
 [Download the tools and videos](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip), extract the ZIP and open `index.html`.<br>
 [下载工具和演示视频](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)，完整解压后打开 `zh.html`。
