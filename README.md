@@ -1,6 +1,6 @@
 # Offline tools · 离线工具
 
-**[11 tools & demos](https://technology1521.github.io/)** · **[中文作品集](https://technology1521.github.io/zh/)** · [ZIP · 离线合集](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
+**[12 tools & demos](https://technology1521.github.io/)** · **[中文作品集](https://technology1521.github.io/zh/)** · [ZIP · 离线合集](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
 
 [Three examples in 27 seconds](https://technology1521.github.io/watch/) · [27 秒看三个例子](https://technology1521.github.io/zh/watch/)<br>
 Try a sample or open a local file. 点开封面即可试用，文件在本机处理。
@@ -10,10 +10,17 @@ Try a sample or open a local file. 点开封面即可试用，文件在本机处
 - **Creators · 创作者**　[Audio → VTT](https://technology1521.github.io/cuefold/)<br>
   [Source · 源码](https://github.com/technology1521/cuefold) · [Demo](https://technology1521.github.io/notes/podcast-chapters/) · [中文演示](https://technology1521.github.io/zh/notes/podcast-chapters/)
 
+[![Inkveil · Mark up a screenshot and verify the redactions](inkveil.png)](https://technology1521.github.io/inkveil/)
+
+**[Inkveil · Redact a screenshot](https://technology1521.github.io/inkveil/)** · [Source · 源码](https://github.com/technology1521/inkveil) · [Demo](https://technology1521.github.io/notes/redact-a-screenshot/) · [中文演示](https://technology1521.github.io/zh/notes/redact-a-screenshot/)<br>
+标出 413 报错，遮住邮箱和预览链接。下载前重新打开 PNG，逐个核验遮挡区里的像素。
+
 [![Repo Loom · Explore file sizes in a treemap](repo-loom.png)](https://technology1521.github.io/repo-loom/)
 
 **[Find large folders](https://technology1521.github.io/repo-loom/)** · [Source · 源码](https://github.com/technology1521/repo-loom) · [Demo](https://technology1521.github.io/notes/repo-size-map/) · [中文演示](https://technology1521.github.io/zh/notes/repo-size-map/)<br>
 哪个目录最占空间？打开示例中的 atlas 看一眼。16 个珊瑚礁文件占这个目录的 76.3%，占整个项目的 28.1%。
+
+[Why is the ZIP 5.4× the HTML size?](https://technology1521.github.io/notes/source-zip-vs-html/) · [实测三个项目的 78 个文件](https://technology1521.github.io/zh/notes/source-zip-vs-html/)
 
 [![Patch Reel · Turn one Git diff hunk into an image](patch-reel.png)](https://technology1521.github.io/patch-reel/)
 
