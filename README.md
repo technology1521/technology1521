@@ -2,6 +2,9 @@
 
 **[12 tools & demos](https://technology1521.github.io/)** · **[中文作品集](https://technology1521.github.io/zh/)** · [ZIP · 离线合集](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
 
+**[Can you spot four changes?](https://technology1521.github.io/notes/ferry-changes/)** · **[船票找不同](https://technology1521.github.io/zh/notes/ferry-changes/)**<br>
+One change affects only 246 pixels. 漏看这一处，可能白等半小时。
+
 [Three examples in 27 seconds](https://technology1521.github.io/watch/) · [27 秒看三个例子](https://technology1521.github.io/zh/watch/)<br>
 Try a sample or open a local file. 点开封面即可试用，文件在本机处理。
 
@@ -41,10 +44,12 @@ Try a puzzle, open the original files or run a 12-minute workshop. 先做题，�
 **[Cuefold · Mark podcast chapters](https://technology1521.github.io/cuefold/)** · [Source · 源码](https://github.com/technology1521/cuefold)<br>
 在示例曲的 14.250 秒按 `M` 加一章，把起点调到 15 秒。导出 WebVTT，新章从 15 秒到 18 秒，正好 3 秒。
 
-[![Stream Tape · Replay a captured stream and locate the 820 ms pause](stream-tape.png)](https://technology1521.github.io/stream-tape/)
+[![Stream Tape · Compare a gap between events with a pause in visible text](stream-tape.png)](https://technology1521.github.io/stream-tape/)
 
 **[Replay the stream](https://technology1521.github.io/stream-tape/)** · [Source · 源码](https://github.com/technology1521/stream-tape) · [Demo](https://technology1521.github.io/notes/sse-timing/) · [中文演示](https://technology1521.github.io/zh/notes/sse-timing/)<br>
-逐条回放 AI 流式回复，点「最长间隔」找到停顿 820 毫秒的地方，再导出不含原文的时序图。
+中文示例中，最长事件间隔是 820 毫秒，文字却停了 1,013 毫秒。试着找出只有空白的那条事件。
+
+[Try two offline streams · ZIP](https://technology1521.github.io/data/stream-tape-pauses/stream-tape-pauses-60140296ec.zip) · 每隔 250 毫秒都有事件，文字为什么还会停一秒？
 
 [How four SSE events became five](https://technology1521.github.io/notes/sse-byte-split/) · [4 条 SSE 消息怎么变成了 5 条？](https://technology1521.github.io/zh/notes/sse-byte-split/)
 
@@ -90,7 +95,7 @@ Try a puzzle, open the original files or run a 12-minute workshop. 先做题，�
 [![Frame Delta · Exclude a moving status light from two screenshots](frame-delta.png)](https://technology1521.github.io/frame-delta/)
 
 **[Compare screenshots](https://technology1521.github.io/frame-delta/)** · [Source · 源码](https://github.com/technology1521/frame-delta) · [Demo](https://technology1521.github.io/notes/ignore-moving-pixels/) · [中文演示](https://technology1521.github.io/zh/notes/ignore-moving-pixels/)<br>
-两张船票有四处变化。框掉右上角的状态灯，就能单独查看剩下三处，导出轮廓图。
+选择变化区域，检查前后两帧。可以导出局部对比 GIF，也可以只保存双色轮廓图。
 
 [Download the tools and videos](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip), extract the ZIP and open `index.html`.<br>
 [下载工具和演示视频](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)，完整解压后打开 `zh.html`。
