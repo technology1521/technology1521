@@ -5,6 +5,9 @@
 [Three examples in 27 seconds](https://technology1521.github.io/watch/) · [27 秒看三个例子](https://technology1521.github.io/zh/watch/)<br>
 Try a sample or open a local file. 点开封面即可试用，文件在本机处理。
 
+**[Six debugging puzzles](https://technology1521.github.io/challenge/) · [挑战六道排错题](https://technology1521.github.io/zh/challenge/)**<br>
+Try a puzzle, open the original files or run a 12-minute workshop. 先做题，再动手验证。页面里有投屏讲稿和可打印题卡。
+
 [Experiments](https://technology1521.github.io/experiments/) · [动手实测](https://technology1521.github.io/zh/experiments/) · [Atom](https://technology1521.github.io/feed.xml) · [订阅中文实测](https://technology1521.github.io/zh/feed.xml)
 
 **[Four commits, one, then zero](https://technology1521.github.io/notes/git-year-count/)** · [同一组 Git 记录，为什么跨年后从 4 到 1 再到 0？](https://technology1521.github.io/zh/notes/git-year-count/)
