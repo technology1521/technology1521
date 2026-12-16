@@ -2,6 +2,8 @@
 
 [13 tools](https://technology1521.github.io/) · [中文工具集](https://technology1521.github.io/zh/) · [ZIP · 离线包](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
 
+[Screenshots](https://technology1521.github.io/#tools=screenshots) · [截图对比与遮挡](https://technology1521.github.io/zh/#tools=screenshots) · [CSV & JSON](https://technology1521.github.io/#tools=data) · [表格与数据](https://technology1521.github.io/zh/#tools=data) · [AI tools](https://technology1521.github.io/#tools=ai) · [AI 用量与评测](https://technology1521.github.io/zh/#tools=ai)
+
 [![Prompt Race · Compare two runs that both scored 6 out of 8](prompt-race.png)](https://technology1521.github.io/prompt-race/)
 
 **[Prompt Race](https://github.com/technology1521/prompt-race)** · [Try it](https://technology1521.github.io/prompt-race/) · [Walkthrough](https://technology1521.github.io/notes/same-score/) · [中文演示](https://technology1521.github.io/zh/notes/same-score/)<br>
@@ -10,9 +12,9 @@ Both runs scored 6/8. Which one cut the return window from 30 to 14 days?<br>
 
 [![Stream Tape · Compare a gap between events with a pause in visible text](stream-tape.png)](https://technology1521.github.io/stream-tape/)
 
-**[Stream Tape](https://github.com/technology1521/stream-tape)** · [Replay](https://technology1521.github.io/stream-tape/) · [Walkthrough](https://technology1521.github.io/notes/sse-timing/) · [中文演示](https://technology1521.github.io/zh/notes/sse-timing/)<br>
-The stream kept going. Why did the words stop?<br>
-中文示例最长事件间隔 820 毫秒，文字却停了 1,013 毫秒。
+**[Stream Tape](https://github.com/technology1521/stream-tape)** · [Replay](https://technology1521.github.io/stream-tape/) · [Four events](https://technology1521.github.io/notes/sse-timing/) · [四条事件入门](https://technology1521.github.io/zh/notes/sse-timing/)<br>
+[The events were 820 ms apart. Why did the words stop for 895 ms?](https://technology1521.github.io/notes/share-sse-timing/) · [Replay event 20](https://technology1521.github.io/stream-tape/#sample=orbit&event=20&lang=en)<br>
+[中文示例里，事件相隔 820 毫秒，文字怎么停了 1,013 毫秒？](https://technology1521.github.io/zh/notes/share-sse-timing/) · [回放第 20 个事件](https://technology1521.github.io/stream-tape/#sample=orbit&event=20&lang=zh)
 
 [Watch 3 demos in 27s](https://technology1521.github.io/watch/) · [27 秒看演示](https://technology1521.github.io/zh/watch/)<br>
 [6 debugging puzzles](https://technology1521.github.io/challenge/) · [六道排错题](https://technology1521.github.io/zh/challenge/)
@@ -25,6 +27,8 @@ The stream kept going. Why did the words stop?<br>
 **[Token Receipt](https://github.com/technology1521/token-receipt)** · [Try it](https://technology1521.github.io/token-receipt/) · [Walkthrough](https://technology1521.github.io/notes/count-tokens-once/) · [中文演示](https://technology1521.github.io/zh/notes/count-tokens-once/)<br>
 This sample has 11,000 tokens. Which two columns make it look like 19,400?<br>
 一份用量记录里，哪两列重复加出了 8,400 个 token？
+
+[Where did the extra 9,000 tokens come from?](https://technology1521.github.io/notes/token-math/) · [动手改一张多算了 60% 的表格](https://technology1521.github.io/zh/notes/token-math/)
 
 **[Eight minutes plus one makes 81?](https://technology1521.github.io/notes/eight-minutes/)** · **[八分钟加一分钟，怎么变成了 81？](https://technology1521.github.io/zh/notes/eight-minutes/)**<br>
 Switch between `8` and `"8"` on the pickup display. 看两个引号怎么改变叫号屏的读数。
