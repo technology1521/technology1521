@@ -1,8 +1,8 @@
 # Offline tools · 离线工具
 
-[13 tools](https://technology1521.github.io/) · [中文工具集](https://technology1521.github.io/zh/) · [ZIP · 离线包](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
+[14 tools](https://technology1521.github.io/) · [中文工具集](https://technology1521.github.io/zh/) · [ZIP · 离线包](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
 
-[Screenshots](https://technology1521.github.io/#tools=screenshots) · [截图对比与遮挡](https://technology1521.github.io/zh/#tools=screenshots) · [CSV & JSON](https://technology1521.github.io/#tools=data) · [表格与数据](https://technology1521.github.io/zh/#tools=data) · [AI tools](https://technology1521.github.io/#tools=ai) · [AI 用量与评测](https://technology1521.github.io/zh/#tools=ai)
+[Time](https://technology1521.github.io/#tools=time) · [时间工具](https://technology1521.github.io/zh/#tools=time) · [Screenshots](https://technology1521.github.io/#tools=screenshots) · [截图对比与遮挡](https://technology1521.github.io/zh/#tools=screenshots) · [CSV & JSON](https://technology1521.github.io/#tools=data) · [表格与数据](https://technology1521.github.io/zh/#tools=data) · [AI tools](https://technology1521.github.io/#tools=ai) · [AI 用量与评测](https://technology1521.github.io/zh/#tools=ai)
 
 [![Prompt Race · Compare two runs that both scored 6 out of 8](prompt-race.png)](https://technology1521.github.io/prompt-race/)
 
@@ -106,7 +106,13 @@ One change affects just 246 pixels. 漏看这一处，可能跑错码头。
 </details>
 
 <details>
-<summary><b>Media &amp; color · 字幕、播客与配色</b></summary>
+<summary><b>Time, media &amp; color · 周会、字幕、播客与配色</b></summary>
+
+[![Meeting Drift · London at 14:00, 13:00 and 14:00 again](meeting-drift.png)](https://technology1521.github.io/meeting-drift/)
+
+**[Meeting Drift](https://github.com/technology1521/meeting-drift)** · [Try it](https://technology1521.github.io/meeting-drift/) · [Five Mondays](https://technology1521.github.io/notes/five-mondays/) · [中文演示](https://technology1521.github.io/zh/notes/five-mondays/)<br>
+New York keeps 09:00. Why does London move twice?<br>
+试试把三地可用时段放宽到 07:00 至 21:00，看看哪一周最难排。
 
 [![Subtitle Loom · Synchronize two drifting subtitle tracks](subtitle-loom.png)](https://technology1521.github.io/subtitle-loom/)
 
