@@ -1,8 +1,13 @@
 # Offline tools · 离线工具
 
-[17 tools](https://technology1521.github.io/) · [中文工具集](https://technology1521.github.io/zh/) · [ZIP · 离线包](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
+[18 tools](https://technology1521.github.io/) · [中文工具集](https://technology1521.github.io/zh/) · [ZIP · 离线包](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
 
-[Creative](https://technology1521.github.io/#tools=visual) · [创作工具](https://technology1521.github.io/zh/#tools=visual) · [Time](https://technology1521.github.io/#tools=time) · [时间工具](https://technology1521.github.io/zh/#tools=time) · [Screenshots](https://technology1521.github.io/#tools=screenshots) · [截图拼接、对比与遮挡](https://technology1521.github.io/zh/#tools=screenshots) · [CSV & JSON](https://technology1521.github.io/#tools=data) · [表格与数据](https://technology1521.github.io/zh/#tools=data) · [AI tools](https://technology1521.github.io/#tools=ai) · [AI 对话与评测](https://technology1521.github.io/zh/#tools=ai)
+[![Agent Wrapped · A fictional year in Claude Code and Codex](agent-wrapped.png)](https://technology1521.github.io/agent-wrapped/?lang=en)
+
+**[Agent Wrapped](https://github.com/technology1521/agent-wrapped)** · [Try a sample year](https://technology1521.github.io/agent-wrapped/?lang=en) · [中文演示](https://technology1521.github.io/agent-wrapped/?lang=zh)<br>
+Turn a year of Claude Code and Codex sessions into a poster on your device. You can hide your hourly activity on PNG and SVG exports.<br>
+在本机生成 AI 编程年报。分享前，勾选「在 PNG 和 SVG 海报上隐藏作息规律」。<br>
+[172 + 205 = 250 active days?](https://technology1521.github.io/notes/overlapping-days/) · [两份年报有多少天重合？](https://technology1521.github.io/zh/notes/overlapping-days/)
 
 [![Prompt Race · Compare two runs that both scored 6 out of 8](prompt-race.png)](https://technology1521.github.io/prompt-race/)
 
@@ -10,18 +15,20 @@
 Both runs scored 6/8. Which one cut the return window from 30 to 14 days?<br>
 两组回答同分，哪一组缩短了退货期？也可以[先盲评四组回答](https://technology1521.github.io/prompt-race/#blind-zh)。
 
+**[Try three AI questions](https://technology1521.github.io/ai-quiz/) · [三个 AI 数字，看看能答对几题](https://technology1521.github.io/zh/ai-quiz/)**<br>
+[Watch 3 demos in 27s](https://technology1521.github.io/watch/) · [27 秒看演示](https://technology1521.github.io/zh/watch/)<br>
+[6 debugging puzzles](https://technology1521.github.io/challenge/) · [六道排错题](https://technology1521.github.io/zh/challenge/)
+
+[Creative](https://technology1521.github.io/#tools=visual) · [创作工具](https://technology1521.github.io/zh/#tools=visual) · [Time](https://technology1521.github.io/#tools=time) · [时间工具](https://technology1521.github.io/zh/#tools=time) · [Screenshots](https://technology1521.github.io/#tools=screenshots) · [截图拼接、对比与遮挡](https://technology1521.github.io/zh/#tools=screenshots) · [CSV & JSON](https://technology1521.github.io/#tools=data) · [表格与数据](https://technology1521.github.io/zh/#tools=data) · [AI tools](https://technology1521.github.io/#tools=ai) · [AI 对话与评测](https://technology1521.github.io/zh/#tools=ai)
+
+<details>
+<summary><b>AI chats &amp; experiments · 对话交接、用量、评测与流式输出</b></summary>
+
 [![Stream Tape · Compare a gap between events with a pause in visible text](stream-tape.png)](https://technology1521.github.io/stream-tape/)
 
 **[Stream Tape](https://github.com/technology1521/stream-tape)** · [Replay](https://technology1521.github.io/stream-tape/) · [Four events](https://technology1521.github.io/notes/sse-timing/) · [四条事件入门](https://technology1521.github.io/zh/notes/sse-timing/)<br>
 [The events were 820 ms apart. Why did the words stop for 895 ms?](https://technology1521.github.io/notes/share-sse-timing/) · [Replay event 20](https://technology1521.github.io/stream-tape/#sample=orbit&event=20&lang=en)<br>
 [中文示例里，事件相隔 820 毫秒，文字怎么停了 1,013 毫秒？](https://technology1521.github.io/zh/notes/share-sse-timing/) · [回放第 20 个事件](https://technology1521.github.io/stream-tape/#sample=orbit&event=20&lang=zh)
-
-**[Try three AI questions](https://technology1521.github.io/ai-quiz/) · [三个 AI 数字，看看能答对几题](https://technology1521.github.io/zh/ai-quiz/)**<br>
-[Watch 3 demos in 27s](https://technology1521.github.io/watch/) · [27 秒看演示](https://technology1521.github.io/zh/watch/)<br>
-[6 debugging puzzles](https://technology1521.github.io/challenge/) · [六道排错题](https://technology1521.github.io/zh/challenge/)
-
-<details>
-<summary><b>AI chats &amp; experiments · 对话交接、用量、评测与流式输出</b></summary>
 
 [![Turn Folio · Select messages 3, 4 and 8 from a chat about duplicate saves](turn-folio.png)](https://technology1521.github.io/turn-folio/)
 
