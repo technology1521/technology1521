@@ -1,8 +1,8 @@
 # Offline tools · 离线工具
 
-[16 tools](https://technology1521.github.io/) · [中文工具集](https://technology1521.github.io/zh/) · [ZIP · 离线包](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
+[17 tools](https://technology1521.github.io/) · [中文工具集](https://technology1521.github.io/zh/) · [ZIP · 离线包](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
 
-[Creative](https://technology1521.github.io/#tools=visual) · [创作工具](https://technology1521.github.io/zh/#tools=visual) · [Time](https://technology1521.github.io/#tools=time) · [时间工具](https://technology1521.github.io/zh/#tools=time) · [Screenshots](https://technology1521.github.io/#tools=screenshots) · [截图拼接、对比与遮挡](https://technology1521.github.io/zh/#tools=screenshots) · [CSV & JSON](https://technology1521.github.io/#tools=data) · [表格与数据](https://technology1521.github.io/zh/#tools=data) · [AI tools](https://technology1521.github.io/#tools=ai) · [AI 用量与评测](https://technology1521.github.io/zh/#tools=ai)
+[Creative](https://technology1521.github.io/#tools=visual) · [创作工具](https://technology1521.github.io/zh/#tools=visual) · [Time](https://technology1521.github.io/#tools=time) · [时间工具](https://technology1521.github.io/zh/#tools=time) · [Screenshots](https://technology1521.github.io/#tools=screenshots) · [截图拼接、对比与遮挡](https://technology1521.github.io/zh/#tools=screenshots) · [CSV & JSON](https://technology1521.github.io/#tools=data) · [表格与数据](https://technology1521.github.io/zh/#tools=data) · [AI tools](https://technology1521.github.io/#tools=ai) · [AI 对话与评测](https://technology1521.github.io/zh/#tools=ai)
 
 [![Prompt Race · Compare two runs that both scored 6 out of 8](prompt-race.png)](https://technology1521.github.io/prompt-race/)
 
@@ -21,7 +21,13 @@ Both runs scored 6/8. Which one cut the return window from 30 to 14 days?<br>
 [6 debugging puzzles](https://technology1521.github.io/challenge/) · [六道排错题](https://technology1521.github.io/zh/challenge/)
 
 <details>
-<summary><b>AI experiments · 用量、评测与流式输出</b></summary>
+<summary><b>AI chats &amp; experiments · 对话交接、用量、评测与流式输出</b></summary>
+
+[![Turn Folio · Select messages 3, 4 and 8 from a chat about duplicate saves](turn-folio.png)](https://technology1521.github.io/turn-folio/)
+
+**[Turn Folio](https://github.com/technology1521/turn-folio)** · [Pick messages](https://technology1521.github.io/turn-folio/) · [Three of eight](https://technology1521.github.io/notes/three-of-eight/) · [中文演示](https://technology1521.github.io/zh/notes/three-of-eight/)<br>
+Share the requirement, the fix and the test result from an AI chat. Keep the original message numbers.<br>
+从 8 条对话里选出第 3、4、8 条。打开 Markdown 交接稿，在第 8 条里查看连点两次保存的测试结果。
 
 [![Three AI numbers · 三个 AI 数字 · 30 or 130 days, an 820 ms gap and a token receipt](ai-quiz.png)](https://technology1521.github.io/ai-quiz/)
 
