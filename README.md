@@ -1,8 +1,8 @@
 # Offline tools · 离线工具
 
-[15 tools](https://technology1521.github.io/) · [中文工具集](https://technology1521.github.io/zh/) · [ZIP · 离线包](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
+[16 tools](https://technology1521.github.io/) · [中文工具集](https://technology1521.github.io/zh/) · [ZIP · 离线包](https://github.com/technology1521/technology1521.github.io/releases/latest/download/offline-tools.zip)
 
-[Creative](https://technology1521.github.io/#tools=visual) · [创作工具](https://technology1521.github.io/zh/#tools=visual) · [Time](https://technology1521.github.io/#tools=time) · [时间工具](https://technology1521.github.io/zh/#tools=time) · [Screenshots](https://technology1521.github.io/#tools=screenshots) · [截图对比与遮挡](https://technology1521.github.io/zh/#tools=screenshots) · [CSV & JSON](https://technology1521.github.io/#tools=data) · [表格与数据](https://technology1521.github.io/zh/#tools=data) · [AI tools](https://technology1521.github.io/#tools=ai) · [AI 用量与评测](https://technology1521.github.io/zh/#tools=ai)
+[Creative](https://technology1521.github.io/#tools=visual) · [创作工具](https://technology1521.github.io/zh/#tools=visual) · [Time](https://technology1521.github.io/#tools=time) · [时间工具](https://technology1521.github.io/zh/#tools=time) · [Screenshots](https://technology1521.github.io/#tools=screenshots) · [截图拼接、对比与遮挡](https://technology1521.github.io/zh/#tools=screenshots) · [CSV & JSON](https://technology1521.github.io/#tools=data) · [表格与数据](https://technology1521.github.io/zh/#tools=data) · [AI tools](https://technology1521.github.io/#tools=ai) · [AI 用量与评测](https://technology1521.github.io/zh/#tools=ai)
 
 [![Prompt Race · Compare two runs that both scored 6 out of 8](prompt-race.png)](https://technology1521.github.io/prompt-race/)
 
@@ -51,6 +51,12 @@ Switch between `8` and `"8"` on the pickup display. 看两个引号怎么改变�
 
 <details>
 <summary><b>Files &amp; screenshots · 截图、CSV、JSON 与 ZIP</b></summary>
+
+[![Scroll Splice · Three views of an illustrated ocean field guide](scroll-splice.png)](https://technology1521.github.io/scroll-splice/)
+
+**[Scroll Splice](https://github.com/technology1521/scroll-splice)** · [Stitch screenshots](https://technology1521.github.io/scroll-splice/) · [One missing row](https://technology1521.github.io/notes/one-pixel-join/) · [中文演示](https://technology1521.github.io/zh/notes/one-pixel-join/)<br>
+Three screenshots, two joins and one long PNG. Where did row 717 go?<br>
+用海洋图册试一次，把重叠从 232 调成 233 像素，看看哪一行消失了。
 
 **[Spot four changes](https://technology1521.github.io/notes/ferry-changes/)** · **[船票找不同](https://technology1521.github.io/zh/notes/ferry-changes/)**<br>
 One change affects just 246 pixels. 漏看这一处，可能跑错码头。
